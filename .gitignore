@@ -1,0 +1,4 @@
+*.swp
+.venv/
+pdf-CSV.py
+.python-version
