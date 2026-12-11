@@ -7,7 +7,7 @@ def main():
 	if (len(sys.argv) > 1): 
 		path = Path(sys.argv[1])
 		if path.is_file(): # Extract data from a single file	
-			print(f"\n{pdf_file}")	
+			print(f"\n{path}")	
 			extract_data(sys.argv[1])
 		
 		elif path.is_dir(): # Extract data from a folder
