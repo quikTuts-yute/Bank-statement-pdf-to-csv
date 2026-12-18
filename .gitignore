@@ -2,3 +2,8 @@
 .venv/
 pdf-CSV.py
 .python-version
+.pytest_cache/
+__pycache__/
+test_scotiabank.py
+.tox/
+*.ini
