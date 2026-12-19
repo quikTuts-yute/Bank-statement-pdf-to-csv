@@ -11,5 +11,14 @@ Ensure you have your virutal environment set up and activated for your dependenc
 
 ```
 python -m pip install -r requirements.txt
-python Scotiabank.py <file/folder name>
+python Scotiabank.py <file/folder name> 
 ```
+
+OR
+If you'd like to specify the csv file where the data will be written.
+
+```
+python Scotiabank.py <file/folder name> <output csv file>
+```
+
+Works with Python 3.11+
